@@ -5,6 +5,9 @@ Staggered DiD AnalysisThis code outlines a step-by-step methodological procedure
 Key Evaluation Components
 
 Treatment (The Event): The opening of a new bike-sharing station.
+
 Points of Interest (POIs): Local business and activity venues, including restaurants, workplaces, hotels, and bakeries.
+
 Treated Group: POIs located within a 400m radius of a newly implemented bike-sharing station.
+
 Control Group: POIs that do not have any bike-sharing stations within a 400m radius.
